@@ -1,5 +1,5 @@
 Also contains an English version down below
-Translator: Savee14702
+Translator: Savee14702/百度翻译
 It may(must) have issues, since my grammar is bad
 
 # 此安装在x86-64下进行, 原版可能会因为什么抽象问题安装失败
@@ -27,7 +27,7 @@ It may(must) have issues, since my grammar is bad
 1. First, open Steam, right-click on your GMos, select "Manage", and then click "Browse Local Files"
 <img width="745" height="594" alt="da68eb45-0959-4244-9997-7c75893c1583" src="https://github.com/user-attachments/assets/e5c30ad2-ce8c-4c46-8059-282c4fc123fd" />
 
-2. It should be this path
+2. It should be smth like this path
 <img width="461" height="33" alt="bde5916d-e760-4775-ba2a-d70b36e96aca" src="https://github.com/user-attachments/assets/ea5d92b0-6da6-4c70-9d69-dd63a767f7bc" />
 
 3. Then click in the folder named "garrysmod", and click "addons" after that (You'll need to create it if it don't exist)  
