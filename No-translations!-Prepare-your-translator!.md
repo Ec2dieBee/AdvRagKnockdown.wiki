@@ -1,0 +1,1 @@
+Yes 90% of the contents here is written in Chinese since I'm not a native speaker in English
