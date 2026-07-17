@@ -1,3 +1,7 @@
+Also contains an English version down below
+Translator: Savee14702
+It may(must) have issues, since my grammar is bad
+
 # 此安装在x86-64下进行, 原版可能会因为什么抽象问题安装失败
 
 1. 首先打开Steam 右键你的GMos 选择管理 然后点浏览本地文件
