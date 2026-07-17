@@ -1,1 +1,1 @@
-Welcome to the AdvRagKnockdown wiki!
+Idk how to delete this
