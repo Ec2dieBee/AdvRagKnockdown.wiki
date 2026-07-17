@@ -31,7 +31,7 @@
 It should be like this when you are done(Plz ignore that .git)  
 <img width="775" height="428" alt="424e0948-6d2b-4e56-8f18-27d2e766375f" src="https://github.com/user-attachments/assets/b95d2859-57e6-43a3-9b5f-4faee42d146d" />
 
-4. Now you can get into game(and enter a map) and shoot a Combine elite with ur shotgun(not aiming at the head)(or you "ask" an antlion guard to hit you), knockdowning should occur if it works properly(Check "problems" at bottom-right corner in main menu and see whether it throws you an error(acutually errors?) or not)  
+4. Now you can start ur game(and enter a map) and shoot a Combine elite with ur shotgun(not aiming at the head)(or "ask" an antlion guard to hit you), knockdowning should occur if it works properly(Check "problems" at bottom-right corner in main menu and see whether it throws you an error(acutually errors?) or not)  
 
 Annnnnd don't forget the most important thing! - This needs funchooks! To install it just repeat step 3-1(Or the whole, if you like it) 
 
