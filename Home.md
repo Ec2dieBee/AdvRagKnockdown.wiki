@@ -13,3 +13,7 @@ I'm too lazy to make an English one(and making it may have "expressing issues")
   
 具体时间线: MPNKnockdown(Lost Media)->RagKnockdown->AdvRagKnockdown  
 
+# 不兼容插件(不兼容度从0(有Bug但能凑合用)到1(水火不容))
+ArcCW: 0.25, 问题主要出自被击倒时无法正常射击(尤其是瞄准)
+
+
