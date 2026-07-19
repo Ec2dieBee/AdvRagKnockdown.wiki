@@ -16,5 +16,6 @@ I'm too lazy to make an English one(and making it may have "expressing issues")
 # 不兼容插件(不兼容度从0(有Bug但能凑合用)到1(水火不容))
 ## ArcCW: 0.2
 问题主要出自被击倒时无法正常射击(尤其是瞄准), 除此以外没什么别的Bug
+此外, 被击倒时无法部署脚架
 
 
