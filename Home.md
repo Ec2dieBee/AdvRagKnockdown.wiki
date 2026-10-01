@@ -15,5 +15,5 @@ I'm too lazy to make an English one(and making it may have "expressing issues")
 
 # 不兼容插件(不兼容度从0(有Bug但能凑合用)到1(水火不容))
 ## ArcCW: 0.1
-击倒时无法部署脚架, 瞄准时准心抽搐
+击倒时无法部署脚架, 准星抽搐
 
