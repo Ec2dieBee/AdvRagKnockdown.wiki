@@ -15,5 +15,7 @@ I'm too lazy to make an English one(and making it may have "expressing issues")
 
 # 不兼容插件(不兼容度从0(有Bug但能凑合用)到1(水火不容))
 ## ArcCW: 0.1
-击倒时无法部署脚架, 准星抽搐
+击倒时无法部署脚架(因为算法原因)
+## ZCity Sandbox Weapons(任何形式的)
+完全稀烂击倒后的视角, 并且武器不会正确旋转(毕竟是第三人称...)
 
